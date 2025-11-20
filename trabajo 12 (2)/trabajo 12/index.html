@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analizador de Texto</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe4ec; 
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 900px;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(255, 130, 171, 0.35);
+            border: 2px solid #ff9bbd; 
+        }
+
+        .botones button {
+            margin: 5px;
+            padding: 8px 12px;
+            border: none;
+            background: #4a4a4a;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .botones button:hover {
+            background: #333;
+        }
+
+        #miTexto {
+            width: 100%;
+            height: 180px;
+            margin-top: 12px;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #bbb;
+            resize: none;
+        }
+
+        .titulo-seccion {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        #resultados div {
+            background: #ffd7e5;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #ffb6cf;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    <div class="botones">
+        <button onclick="negrita()">N</button>
+        <button onclick="cursiva()">C</button>
+        <button onclick="subrayado()">S</button>
+        <button onclick="aumentar()">A+</button>
+        <button onclick="reducir()">A-</button>
+        <button onclick="cortar()">Cortar</button>
+        <button onclick="copiar()">Copiar</button>
+        <button onclick="pegar()">Pegar</button>
+    </div>
+
+    <textarea id="miTexto">Hola, espero que tu día esté lleno de sonrisas.
+Te mando un abrazo suavecito como nube.
+Aquí estoy contigo siempre.</textarea>
+
+    <button onclick="analizador.analizarTodo()" style="margin-top:15px;padding:10px 15px;border:none;background:#ff6fa8;color:white;border-radius:8px;font-weight:bold;cursor:pointer;">Mostrar estadísticas</button>
+
+    <hr>
+
+    <div class="titulo-seccion">Motura edicionista</div>
+
+    <div id="resultados">
+        <div>Caracteres: 37 | Palabras: 10 | Vocales: 17 | Consonantes: 21 | Signos: 0</div>
+    </div>
+</div>
+
+<script src="ejercicio.js"></script>
+</body>
+</html>
